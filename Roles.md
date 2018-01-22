@@ -40,3 +40,4 @@ The Root Role is a user who can see, update and delete all data of all users, as
 * Where Roles Are Stored
 * API Routes
 * How to Add New Role
+* Roles UI
