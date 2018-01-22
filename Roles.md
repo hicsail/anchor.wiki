@@ -36,5 +36,7 @@ The Admin Role is a user who can see, update and delete all data of all users, a
 
 The Root Role is a user who can see, update and delete all data of all users, as well as view and edit the system settings such as backups or environment variables. This role is assigned to the user who completed the setup instructions. This user cannot be removed or edited. Only one root user is allowed and cannot be promoted or demoted. The purpose of this account should be to create Admin Users. Admin user will have the same permission, but each person can have their owned admin account rather than sharing the root user. The Root user can use any routes with the scope of 'root'.
  
-
-
+# Topic to Add
+* Where Roles Are Stored
+* API Routes
+* How to Add New Role
